@@ -3,7 +3,7 @@
 <h3 align="center">Business Intelligence Analyst & Solutions Developer | Power BI • SQL • Python • Web Applications</h3>
 
 <p align="center">
-  <a href="www.linkedin.com/in/jaime-andrés-vega-hernández-106087232" target="_blank">
+  <a href="https://www.linkedin.com/in/jaime-andrés-vega-hernández-106087232/" target="_blank">
     <img src="https://img.shields.io/badge/-LinkedIn-0e76a8?style=flat-square&logo=Linkedin&logoColor=white" alt="LinkedIn">
   </a>
   <a href="mailto:jaime.vegah@outlook.com">
